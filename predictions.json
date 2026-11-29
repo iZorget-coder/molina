@@ -5,7 +5,7 @@
     "probabilities": {
       "UP": 0.34700322261162886,
       "DOWN": 0.32093049190520767,
-      "CONSOLIDATION": 0.33206628548316325
+      "CONSOLIDATION": 0.3320662854831633
     },
     "signals": [
       "Bull Breaker",
@@ -33,7 +33,7 @@
     "bias": "DOWN",
     "confidence": 0.4054087182454699,
     "probabilities": {
-      "UP": 0.24803985035508658,
+      "UP": 0.24803985035508652,
       "DOWN": 0.4054087182454699,
       "CONSOLIDATION": 0.346551431399444
     },
@@ -89,10 +89,10 @@
   },
   "XAUUSD": {
     "bias": "DOWN",
-    "confidence": 0.3453295920162436,
+    "confidence": 0.3453295920162435,
     "probabilities": {
       "UP": 0.3146265822439764,
-      "DOWN": 0.3453295920162436,
+      "DOWN": 0.3453295920162435,
       "CONSOLIDATION": 0.34004382573977965
     },
     "signals": [
