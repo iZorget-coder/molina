@@ -1,112 +1,112 @@
 {
   "SPX": {
-    "bias": "UP",
-    "confidence": 0.3609732740230185,
+    "bias": "DOWN",
+    "confidence": 0.3516213880573442,
     "probabilities": {
-      "UP": 0.3609732740230185,
-      "DOWN": 0.3602654623142976,
-      "CONSOLIDATION": 0.2787612636626839
+      "UP": 0.31550519893006307,
+      "DOWN": 0.3516213880573442,
+      "CONSOLIDATION": 0.33287341301259327
     },
     "signals": [
       "Bull Breaker",
       "Bull IFVG"
     ],
-    "close": 7258.06982421875,
-    "date": "2026-12-09",
+    "close": 7046.56982421875,
+    "date": "2026-12-10",
     "trade": {
-      "action": "LONG",
-      "entry": 7308.95,
-      "stop_loss": 7084.8,
-      "take_profit": 7816.7,
-      "risk": 224.15,
-      "reward": 507.75,
-      "risk_reward": 2.27,
+      "action": "SHORT",
+      "entry": 7342.84,
+      "stop_loss": 7565.43,
+      "take_profit": 6882.66,
+      "risk": 222.59,
+      "reward": 460.18,
+      "risk_reward": 2.07,
       "conviction": "Low",
-      "entry_type": "H1 OB zone, prob=0.86, New York 16:00 UTC",
+      "entry_type": "H1 BREAKER zone, prob=0.51, New York 18:00 UTC",
       "stop_source": "ATR 1.5x fallback",
-      "target_source": "Swing High 7816.70 (DOL rank 3)"
+      "target_source": "Swing Low 6882.66 (DOL rank 3)"
     }
   },
   "NDX": {
     "bias": "DOWN",
-    "confidence": 0.4412248056925469,
+    "confidence": 0.4230014051314108,
     "probabilities": {
-      "UP": 0.29294165338871364,
-      "DOWN": 0.4412248056925469,
-      "CONSOLIDATION": 0.2658335409187398
+      "UP": 0.2835039823921482,
+      "DOWN": 0.4230014051314108,
+      "CONSOLIDATION": 0.29349461247644093
     },
     "signals": [
+      "Bull Breaker",
       "Bull IFVG"
     ],
-    "close": 24063.380859375,
-    "date": "2026-12-09",
+    "close": 23334.33984375,
+    "date": "2026-12-10",
     "trade": {
       "action": "SHORT",
       "entry": 27164.55,
-      "stop_loss": 28217.34,
+      "stop_loss": 28198.35,
       "take_profit": 22513.01,
-      "risk": 1052.79,
+      "risk": 1033.8,
       "reward": 4651.54,
-      "risk_reward": 4.42,
+      "risk_reward": 4.5,
       "conviction": "Medium",
-      "entry_type": "H1 OB zone, prob=0.79, New York 18:00 UTC",
+      "entry_type": "H1 BREAKER zone, prob=0.53, New York 18:00 UTC",
       "stop_source": "ATR 1.5x fallback",
       "target_source": "Swing Low 22513.01 (DOL rank 3)"
     }
   },
   "DJI": {
-    "bias": "DOWN",
-    "confidence": 0.3492644722083209,
+    "bias": "UP",
+    "confidence": 0.35045002357492094,
     "probabilities": {
-      "UP": 0.3384669247928977,
-      "DOWN": 0.3492644722083209,
-      "CONSOLIDATION": 0.3122686029987822
+      "UP": 0.35045002357492094,
+      "DOWN": 0.3259133845721493,
+      "CONSOLIDATION": 0.32363659185292987
+    },
+    "signals": [
+      "Bull Breaker",
+      "Bull IFVG"
+    ],
+    "close": 49148.58984375,
+    "date": "2026-12-10",
+    "trade": {
+      "action": "LONG",
+      "entry": 50131.75,
+      "stop_loss": 48829.81,
+      "take_profit": 53289.3,
+      "risk": 1301.94,
+      "reward": 3157.55,
+      "risk_reward": 2.43,
+      "conviction": "Low",
+      "entry_type": "H1 OB zone, prob=0.52, Asia (late) 21:00 UTC",
+      "stop_source": "ATR 1.5x fallback",
+      "target_source": "Swing High 53289.30 (DOL rank 3)"
+    }
+  },
+  "XAUUSD": {
+    "bias": "CONSOLIDATION",
+    "confidence": 0.39927926153303134,
+    "probabilities": {
+      "UP": 0.315742154329708,
+      "DOWN": 0.28497858413726074,
+      "CONSOLIDATION": 0.39927926153303134
     },
     "signals": [
       "Bull Breaker",
       "Bear IFVG"
     ],
-    "close": 50735.171875,
-    "date": "2026-12-09",
-    "trade": {
-      "action": "SHORT",
-      "entry": 50365.34,
-      "stop_loss": 50871.18,
-      "take_profit": 49235.74,
-      "risk": 505.84,
-      "reward": 1129.6,
-      "risk_reward": 2.23,
-      "conviction": "Low",
-      "entry_type": "H1 OB zone, prob=0.61, New York 14:00 UTC",
-      "stop_source": "ifvg zone @ 0.55",
-      "target_source": "Swing Low 49235.74 (DOL rank 3)"
-    }
-  },
-  "XAUUSD": {
-    "bias": "CONSOLIDATION",
-    "confidence": 0.3841149177567317,
-    "probabilities": {
-      "UP": 0.32562877594232736,
-      "DOWN": 0.2902563063009407,
-      "CONSOLIDATION": 0.3841149177567317
-    },
-    "signals": [
-      "Bull Breaker",
-      "Bear IFVG",
-      "BOS Bear"
-    ],
-    "close": 3801.800048828125,
-    "date": "2026-12-09",
+    "close": 3745.800048828125,
+    "date": "2026-12-10",
     "trade": {
       "action": "LONG",
       "entry": 3756.65,
-      "stop_loss": 3575.22,
+      "stop_loss": 3572.51,
       "take_profit": 4148.65,
-      "risk": 181.43,
+      "risk": 184.14,
       "reward": 392.0,
-      "risk_reward": 2.16,
+      "risk_reward": 2.13,
       "conviction": "Medium",
-      "entry_type": "H1 IFVG zone, prob=0.62, Asia (late) 23:00 UTC",
+      "entry_type": "H1 IFVG zone, prob=0.45, Asia (late) 23:00 UTC",
       "stop_source": "ATR 1.5x fallback",
       "target_source": "Swing High 4148.65 (DOL rank 3)"
     }
